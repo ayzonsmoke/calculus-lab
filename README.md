@@ -17,4 +17,3 @@ No account or installation is required. Question history lasts for the current s
 Download this repository, extract it and open index.html alongside both WebP files. No build step is needed. The page bundles KaTeX and DM Sans, with their licences included in the HTML.
 
 Independent practice material. Questions and suggested marks are original and unofficial.
-
